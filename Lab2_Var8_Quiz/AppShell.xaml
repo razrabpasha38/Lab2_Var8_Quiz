@@ -1,0 +1,13 @@
+<Shell
+    x:Class="Lab2_Var8_Quiz.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:Lab2_Var8_Quiz.Views">
+
+    <TabBar>
+        <ShellContent Title="Админ" ContentTemplate="{DataTemplate views:AdminPage}" />
+        <ShellContent Title="Тест" ContentTemplate="{DataTemplate views:QuizPage}" />
+        <ShellContent Title="Статистика" ContentTemplate="{DataTemplate views:StatsPage}" />
+    </TabBar>
+
+</Shell>
